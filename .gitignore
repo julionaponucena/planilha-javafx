@@ -1,0 +1,6 @@
+target/
+jdeploy/
+jdeploy-bundle/
+node_modules/
+.idea/
+*.iml

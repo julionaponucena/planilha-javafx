@@ -1,0 +1,302 @@
+.raiz {
+    -fx-background-color: #f4f6fa;
+    -fx-font-family: "Segoe UI", "Noto Sans", sans-serif;
+}
+
+/* ---------- header ---------- */
+.titulo {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #20304a;
+}
+
+.subtitulo {
+    -fx-font-size: 12px;
+    -fx-text-fill: #64748b;
+}
+
+/* ---------- botões ---------- */
+.button {
+    -fx-background-radius: 8;
+    -fx-padding: 7 16 7 16;
+    -fx-font-size: 13px;
+    -fx-cursor: hand;
+}
+
+.button:focused {
+    -fx-border-color: #20304a;
+    -fx-border-radius: 8;
+    -fx-border-width: 2;
+}
+
+.botao-primario {
+    -fx-background-color: #2f6fed;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.botao-primario:hover {
+    -fx-background-color: #2559c4;
+}
+
+.botao-primario:pressed {
+    -fx-background-color: #1e4aa3;
+}
+
+.button.botao-excluir-linha {
+    -fx-background-color: #fff1f2;
+    -fx-border-color: #fecdd3;
+    -fx-border-radius: 6;
+    -fx-border-width: 1;
+    -fx-text-fill: #c62828;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 3 10 3 10;
+}
+
+.button.botao-excluir-linha:hover {
+    -fx-background-color: #c62828;
+    -fx-border-color: #c62828;
+    -fx-text-fill: white;
+}
+
+.button.botao-excluir-linha:pressed {
+    -fx-background-color: #a51f1f;
+    -fx-border-color: #a51f1f;
+    -fx-text-fill: white;
+}
+
+/* ---------- cards de resumo ---------- */
+.resumo-card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 12;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+    -fx-padding: 12 16 12 16;
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.06), 8, 0, 0, 2);
+}
+
+.card-rotulo {
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #64748b;
+}
+
+.card-valor {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #0f172a;
+}
+
+.card-entradas .card-valor {
+    -fx-text-fill: #1a7f4b;
+}
+
+.card-saidas .card-valor {
+    -fx-text-fill: #c62828;
+}
+
+.card-saldo {
+    -fx-background-color: #20304a;
+    -fx-border-color: #20304a;
+}
+
+.card-saldo .card-rotulo {
+    -fx-text-fill: #aebbd2;
+}
+
+.card-saldo .card-valor {
+    -fx-font-size: 20px;
+    -fx-text-fill: white;
+}
+
+.card-saldo .saldo-negativo {
+    -fx-text-fill: #ff9d94;
+}
+
+/* ---------- tabela ---------- */
+.table-view {
+    -fx-background-color: #ffffff;
+    -fx-background-insets: 0;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.06), 8, 0, 0, 2);
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #20304a;
+    -fx-background-insets: 0;
+    -fx-background-radius: 12 12 0 0;
+    -fx-padding: 0 0 2 0;
+}
+
+.table-view .column-header {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-padding: 8 10 8 10;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.table-view .filler {
+    -fx-background-color: #20304a;
+    -fx-background-radius: 0 12 0 0;
+}
+
+.table-view .corner {
+    -fx-background-color: #20304a;
+    -fx-background-radius: 12 0 0 0;
+}
+
+.table-row-cell {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #eef2f7;
+    -fx-border-width: 0 0 1 0;
+    -fx-cell-size: 34;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #f8fafc;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #eef4ff;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #dbeafe;
+}
+
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: #20304a;
+}
+
+.table-row-cell:empty {
+    -fx-background-color: #ffffff;
+    -fx-border-color: transparent;
+}
+
+.table-cell {
+    -fx-text-fill: #1e293b;
+    -fx-font-size: 13px;
+    -fx-border-color: transparent;
+    -fx-border-width: 1;
+    -fx-padding: 4 10 4 10;
+}
+
+.table-cell:editing {
+    -fx-background-color: #eff6ff;
+    -fx-border-color: #2f6fed;
+    -fx-border-width: 1;
+}
+
+.coluna-data {
+    -fx-alignment: CENTER;
+}
+
+.coluna-valor {
+    -fx-alignment: CENTER_RIGHT;
+}
+
+.coluna-acoes {
+    -fx-alignment: CENTER;
+}
+
+.valor-positivo {
+    -fx-text-fill: #1a7f4b;
+    -fx-font-weight: bold;
+}
+
+.valor-negativo {
+    -fx-text-fill: #c62828;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell:selected .valor-positivo {
+    -fx-text-fill: #1a7f4b;
+}
+
+.table-row-cell:selected .valor-negativo {
+    -fx-text-fill: #c62828;
+}
+
+/* ---------- editor de data ---------- */
+.editor-data {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #cbd5e1;
+    -fx-border-width: 1;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-padding: 0 2 0 0;
+}
+
+.editor-data .text-field {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 3 2 3 6;
+    -fx-pref-width: 72px;
+}
+
+.editor-data .text-field:focused {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+}
+
+.botao-calendario {
+    -fx-background-color: transparent;
+    -fx-background-radius: 4;
+    -fx-padding: 1 6 1 6;
+    -fx-font-size: 11px;
+    -fx-text-fill: #475569;
+    -fx-cursor: hand;
+}
+
+.botao-calendario:hover {
+    -fx-background-color: #e2e8f0;
+}
+
+.botao-calendario:pressed {
+    -fx-background-color: #cbd5e1;
+}
+
+/* ---------- edição: valor/data inválidos ---------- */
+.text-field.valor-invalido,
+.editor-data .text-field.data-invalida {
+    -fx-border-color: #c62828;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+}
+
+/* ---------- placeholder e scrollbar ---------- */
+.table-view .placeholder .label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #64748b;
+}
+
+.scroll-bar:vertical .track,
+.scroll-bar:horizontal .track {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #cbd5e1;
+    -fx-background-radius: 8;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #94a3b8;
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button {
+    -fx-background-color: transparent;
+    -fx-padding: 2;
+}

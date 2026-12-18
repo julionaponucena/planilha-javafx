@@ -1,0 +1,43 @@
+{
+  "name": "financeiro-javafx",
+  "version": "1.0.0",
+  "author": "Júlio Alcântara",
+  "description": "Planilha Financeira desktop em JavaFX: lançamentos editáveis com saldo calculado e persistência em SQLite.",
+  "main": "index.js",
+  "preferGlobal": true,
+  "repository": "",
+  "license": "ISC",
+  "bin": {
+    "financeiro-javafx": "jdeploy-bundle/jdeploy.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "files": [
+    "jdeploy-bundle"
+  ],
+  "dependencies": {
+    "njre": "^0.2.0",
+    "shelljs": "^0.8.4"
+  },
+  "jdeploy": {
+    "jar": "target/financeiro-javafx-1.0.0.jar",
+    "javaVersion": "21",
+    "javafx": true,
+    "javafxVersion": "21.0.2",
+    "jdk": false,
+    "title": "Planilha Financeira",
+    "bundles": [
+      "mac-x64",
+      "mac-arm64",
+      "win",
+      "linux"
+    ],
+    "installers": [
+      "mac-x64",
+      "mac-arm64",
+      "win",
+      "linux"
+    ]
+  }
+}
