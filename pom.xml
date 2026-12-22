@@ -6,7 +6,7 @@
 
     <groupId>com.exemplo</groupId>
     <artifactId>financeiro-javafx</artifactId>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
     <packaging>jar</packaging>
     <name>Planilha Financeira</name>
     <description>Planilha Financeira desktop em JavaFX: lançamentos editáveis com saldo calculado e persistência em SQLite.</description>
